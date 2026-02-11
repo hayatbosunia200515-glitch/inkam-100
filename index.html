@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1, user-scalable=no">
+    <meta name="csrf-token" content="nUe3p1mQveCc0oNl6UWdbUKg8A4IWynRi1XCuPOP">
+    <title>Income Side 100 - Home</title>
+    <meta name="title" content="Income Side 100 - Home">
+    <meta name="description" content="Income Side 100 - Online Income Platform">
+    <meta name="keywords" content="Income Side 100, online income BD, instant loan BD, fast cash Bangladesh">
+    <link rel="shortcut icon" href="images/logo/favicon.ico" type="image/x-icon">
+
+    <link rel="apple-touch-icon" href="images/logo/logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Income Side 100 - Home">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Income Side 100 - Online Income Platform">
+    <meta property="og:description" content="Income Side 100 - Online Income Platform">
+    <meta property="og:image" content="images/logo/logo.png">
+    <meta property="og:url" content="https://incomeside100.com">
+
+    <!-- CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/custom.css">
+    <style>
+        body {
+            background: radial-gradient(circle at top, #0f0c29, #302b63, #24243e);
+            color: #fff;
+        }
+
+        .appHeader {
+            background: linear-gradient(45deg, #ff00cc, #3333ff);
+            box-shadow: 0 0 15px #ff00cc;
+        }
+
+        .neon-btn {
+            background: linear-gradient(45deg, #00f5ff, #00ff85);
+            box-shadow: 0 0 12px #00f5ff;
+            border: none;
+            border-radius: 10px;
+            color: #000;
+            font-weight: bold;
+            padding: 10px 14px;
+        }
+
+        .icon-box i {
+            filter: drop-shadow(0 0 6px #00f5ff);
+        }
+
+        .card-glow {
+            background: rgba(0, 0, 0, 0.5);
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+            border-radius: 12px;
+        }
+
+        footer {
+            background: #000 !important;
+            box-shadow: 0 -3px 10px rgba(0, 255, 255, 0.3);
+        }
+
+        footer p {
+            color: #0ff !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- App Header -->
+<div class="appHeader text-light d-flex align-items-center justify-content-between px-3 py-2">
+    <div class="left">
+        <a href="#" class="headerButton" data-bs-toggle="modal" data-bs-target="#sidebarPanel">
+            <img src="images/xitdev.png" alt="avatar" class="img-fluid border rounded-circle" style="width: 40px;height: 40px;">
+        </a>
+    </div>
+
+    <div class="pageTitle left text-light fw-bold">
+        Income Side 100
+    </div>
+
+    <div class="pageTitle left" style="margin-top: 15px;font-size: 12px;">
+        <span id="tap" onclick="showBalance()">Tap To Balance</span>
+        <span id="bal" style="display:none;">0.00 ৳</span>
+    </div>
+
+    <div class="right">
+        <a href="logout.php">
+            <span class="rounded-full absolute">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true" class="h-7 font-bold cursor-pointer w-7 text-light"
+                    style="margin-right: 5px;background: none;color:#fff;padding: 3px;border-radius: 50%;width: 35px;">
+                    <path fill-rule="evenodd"
+                        d="M7.5 3.75A1.5 1.5 0 006 5.25v13.5a1.5 1.5 0 001.5 1.5h6a1.5 1.5 0 001.5-1.5V15a.75.75 0 011.5 0v3.75a3 3 0 01-3 3h-6a3 3 0 01-3-3V5.25a3 3 0 013-3h6a3 3 0 013 3V9A.75.75 0 0115 9V5.25a1.5 1.5 0 00-1.5-1.5h-6zm10.72 4.72a.75.75 0 011.06 0l3 3a.75.75 0 010 1.06l-3 3a.75.75 0 11-1.06-1.06l1.72-1.72H9a.75.75 0 010-1.5h10.94l-1.72-1.72a.75.75 0 010-1.06z"
+                        clip-rule="evenodd"></path>
+                </svg>
+            </span>
+        </a>
+    </div>
+</div>
+<!-- * App Header -->
+
+<br><br><br>
+
+<div class="container">
+    <div class="px-2 pt-0 ">
+
+        <!-- Welcome Card -->
+        <div class="row mt-0 mb-2 text-center card-glow p-3">
+            <h1 class="text-lg mb-1 text-info">স্বাগতম!</h1>
+            <p class="text-sm text-light mb-2">আপনার অনলাইন ইনকামের জন্য আমরা প্রস্তুত</p>
+            <a href="loanapply.php">
+                <button class="neon-btn mb-2">
+                    💰 লোন আবেদন করুন
+                </button>
+            </a>
+        </div>
+
+        <!-- Main Menu -->
+        <div class="row mt-1 text-center card-glow p-2">
+            <div class="col-3 px-0 icon-box">
+                <a href="loanapply.php" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-shield-plus text-info" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">লোন আবেদন</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-3 px-0 icon-box">
+                <a href="withdraw.php" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-shield-minus text-success" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">ক্যাশ আউট</h6>
+                    </div>
+                </a>
+            </div>
+
+            <!-- জমা দিন বাটন (Modal Trigger) -->
+            <div class="col-3 px-0 icon-box">
+                <a href="javascript:void(0)" onclick="showDepositNumber()" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-wallet text-warning" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">জমা দিন</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-3 px-0 icon-box">
+                <a href="profile.php" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-user-circle text-primary" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">প্রোফাইল</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-3 px-0 icon-box">
+                <a href="loan_history.php" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-spreadsheet text-info" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">আমার লোন</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-3 px-0 icon-box">
+                <a href="service_requests_statement.php" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-spreadsheet text-success" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">লেনদেনসমূহ</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-3 px-0 icon-box">
+                <a href="/" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bxl-whatsapp text-success" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">যোগাযোগ</h6>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-3 px-0 icon-box">
+                <a href="about.php" style="text-decoration: none;">
+                    <div class="p-2">
+                        <i class="bx bx-info-circle text-warning" style="font-size: 30px;"></i>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">সম্পর্কে</h6>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Slider -->
+        <div class="row mt-2 card-glow p-2">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <a href="/" target="_blank">
+                            <img src="../images/slider/loan_1703837924854.png" class="d-block rounded"
+                                alt="slider1" style="height: 150px !important;width: 100%;">
+                        </a>
+                    </div>
+                    <div class="carousel-item">
+                        <a href="/" target="_blank">
+                            <img src="../images/slider/hjkk.png" class="d-block rounded"
+                                alt="slider2" style="height: 150px !important;width: 100%;">
+                        </a>
+                    </div>
+                    <div class="carousel-item">
+                        <a href="/" target="_blank">
+                            <img src="../images/slider/nbnhjh.png" class="d-block rounded"
+                                alt="slider3" style="height: 150px !important;width: 100%;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Partners -->
+        <div class="row mt-2 text-center card-glow p-3">
+            <p class="text-light mb-0">বিশ্বস্ত আর্থিক প্রতিষ্ঠান থেকে সেবা নিন</p>
+            <p class="text-info" style="font-size: 20px;font-weight: 700;margin-bottom:-5px;">আমাদের পার্টনার</p>
+            <div class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <div class="p-2">
+                        <center>
+                            <img src="/images/city-bank.png" alt="Income Side 100" style="border-radius: 5px;" width="50" height="50">
+                        </center>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">সিটি ব্যাংক</h6>
+                    </div>
+                </a>
+            </div>
+            <div class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <div class="p-2">
+                        <center>
+                            <img src="/images/brac-bank.png" alt="Income Side 100" style="border-radius: 5px;" width="50" height="50">
+                        </center>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">ব্রাক ব্যাংক</h6>
+                    </div>
+                </a>
+            </div>
+            <div class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <div class="p-2">
+                        <center>
+                            <img src="/images/sonali-bank.png" alt="Income Side 100" style="border-radius: 5px;" width="50" height="50">
+                        </center>
+                        <h6 class="text-center text-light" style="font-size: 12px;font-weight: 400;">সোনালী ব্যাংক</h6>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <br><br><br>
+    </div>
+</div>
+
+<!-- Deposit Number Modal -->
+<div class="modal fade" id="depositModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 rounded-4 shadow-lg" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: #fff;">
+      <div class="modal-body text-center p-4">
+        <h5 class="fw-bold text-info mb-3">💸 জমা দেওয়ার নাম্বার</h5>
+        <p class="fs-4 fw-bold text-warning">01777777777</p>
+        <p class="text-light">👉 সেন্ড মানি করুন</p>
+        <button class="btn btn-success mt-3" data-bs-dismiss="modal">ঠিক আছে</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer py-1 fixed-bottom">
+    <div class="container">
+        <div class="row no-gutters justify-content-around text-center">
+            <div class="col-4">
+                <a href="/" style="text-decoration: none;">
+                    <i class="bx bx-home text-info" style="font-size: 30px;"></i>
+                    <p class="mb-0">হোম</p>
+                </a>
+            </div>
+
+            <div class="col-4">
+                <a href="loanapply.php" style="text-decoration: none;">
+                    <i class="bx bx-money text-success" style="font-size: 30px;"></i>
+                    <p class="mb-0">লোন</p>
+                </a>
+            </div>
+
+            <div class="col-4">
+                <a href="service_requests_statement.php" style="text-decoration: none;">
+                    <i class="bx bx-envelope text-warning" style="font-size: 30px;"></i>
+                    <p class="mb-0">ইনবক্স</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function showBalance() {
+        var balanceElement = document.getElementById("bal");
+        var tapElement = document.getElementById("tap");
+
+        balanceElement.style.display = "inline";
+        tapElement.textContent = "";
+
+        setTimeout(function () {
+            balanceElement.style.display = "none";
+            tapElement.textContent = "Tap To Balance";
+        }, 5000);
+    }
+
+    function showDepositNumber() {
+        const modal = new bootstrap.Modal(document.getElementById('depositModal'));
+        modal.show();
+    }
+</script>
+
+</body>
+</html>
